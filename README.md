@@ -2,7 +2,7 @@
   <img src="./banner.jpg" width="100%">
 </p>
 
-<h1 align="center">Hey 👋 I'm Guilherme F.S.</h1>
+<h1 align="center">Hello I'm Guilherme F.S.</h1>
 
 <h3 align="center">Developer & Editor • Building WebSenses • São Paulo, BR</h3>
 
@@ -23,7 +23,6 @@
 > Inspired by Spider-Man: always learning, always building, always swinging back after a bug. 🕸️
 
 - 🕷️ Currently building **[WebSenses](https://websenses.netlify.app)**, a real-time 2D GPS inspired by the Spider-Tracker
-- ⚡ Working on **[NXTSTEP](https://nxt111.netlify.app)** , an app for routine, training, studies and personal growth
 - 🎬 Editing videos when I'm not coding
 - 🌱 Always learning something new
 
@@ -49,14 +48,6 @@ Real-time 2D GPS inspired by the Spider-Tracker.
 
 </td>
 <td width="50%" valign="top">
-
-### ⚡ NXTSTEP
-Routine, training, studies and personal growth.
-
-**Status:** `updating`
-
-<!-- troque o # pelo link real -->
-<a href="#"><img src="https://img.shields.io/badge/Repository-1F6FEB?style=flat-square&logo=github&logoColor=white" alt="Repository"></a>
 
 </td>
 </tr>
